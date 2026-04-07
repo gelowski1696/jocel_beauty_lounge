@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --cream: #F5F0EB;
+    --warm-white: #FDFBF8;
+    --gold: #C4A265;
+    --gold-light: #D4B87A;
+    --rose-dust: #C9A6A0;
+    --rose-soft: #E8D5D1;
+    --charcoal: #2C2C2C;
+    --dark-brown: #3D2B1F;
+    --muted: #8A7D74;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--warm-white);
+    color: var(--charcoal);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--gold);
+    color: var(--warm-white);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--gold);
+  border-radius: 0;
+}
+
+/* Gold decorative line */
+.gold-line {
+  width: 60px;
+  height: 1px;
+  background: var(--gold);
+}
+
+/* Section padding responsive */
+.section-padding {
+  @apply py-20 px-6 md:py-24 lg:py-32 lg:px-10;
+}
